@@ -1,0 +1,142 @@
+/*
+  styles.css — site-wide styles for CTF practice site
+  Author: <Your Name Surname>
+*/
+
+:root {
+  --main-bg: #f4f4f4;
+  --main-color: #222;
+  --accent: #0078d7;
+  --accent-dark: #005fa3;
+  --font-main: 'Segoe UI', Arial, sans-serif;
+}
+
+html {
+  box-sizing: border-box;
+  font-size: 16px;
+  background: var(--main-bg);
+}
+*, *:before, *:after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  color: var(--main-color);
+  background: var(--main-bg);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+header, nav, main, section, article, aside, footer {
+  display: block;
+}
+
+header {
+  background: var(--accent);
+  color: #fff;
+  padding: 1.5rem 0 1rem 0;
+  text-align: center;
+}
+
+nav {
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 0.5rem 0;
+  text-align: center;
+}
+nav a {
+  color: var(--accent);
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 500;
+}
+nav a:hover, nav a:focus {
+  color: var(--accent-dark);
+  text-decoration: underline;
+}
+
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  padding: 2rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 2rem;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+  margin-top: 0;
+}
+
+/* Accessibility */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  z-index: 100;
+  background: #fff;
+  color: var(--accent);
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  width: auto;
+  height: auto;
+  outline: 2px solid var(--accent);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  main {
+    padding: 1rem;
+  }
+  nav a {
+    display: block;
+    margin: 0.5rem 0;
+  }
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --main-bg: #181a1b;
+    --main-color: #f4f4f4;
+    --accent: #4ea1ff;
+    --accent-dark: #1e5a8a;
+  }
+  body, main {
+    background: var(--main-bg);
+    color: var(--main-color);
+  }
+  header, footer {
+    background: #111;
+    color: #fff;
+  }
+  nav {
+    background: #222;
+    border-bottom: 1px solid #333;
+  }
+  nav a {
+    color: var(--accent);
+  }
+}
+
+/* Add exercise-specific styles below with comments */
